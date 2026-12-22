@@ -3,3 +3,29 @@
 ################################################################################
 
 /.vs
+# binaries
+/agent
+/agent.exe
+*.exe
+*.test
+
+# coverage
+coverage.out
+coverage.html
+
+# editor
+.idea/
+.vscode/
+
+# generated docs / workbuddy project data
+/output/
+/.workbuddy/
+
+# secrets & local env
+.env
+.env.local
+.env.*.local
+
+# OS / misc
+.DS_Store
+*.out
